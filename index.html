@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="vi">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="So thu chi ca nhan hoac ho kinh doanh: ghi khoan thu, khoan chi, xem tong ket va so du con lai" />
+    <title>So Thu Chi Nho — Công cụ online miễn phí, riêng tư</title>
+  </head>
+  <body>
+    <div class="app">
+      <header class="hero">
+        <div class="hero-badge">💸</div>
+        <h1>Sổ Thu Chi Nhỏ</h1>
+        <p class="hero-sub">Tiền đi đâu hết rồi? Ghi vài dòng mỗi ngày, cuối tháng nhìn một phát là rõ.</p>
+        <span class="privacy">🔒 Chạy 100% trên trình duyệt — dữ liệu không rời máy bạn</span>
+      </header>
+      <main>
+      <section class="card no-print">
+        <h2>Ghi giao dịch</h2>
+        <div class="grid grid-2">
+          <div class="field"><label>Loại</label><select id="type"><option value="out">Chi tiền (−)</option><option value="in">Thu tiền (+)</option></select></div>
+          <div class="field"><label>Số tiền (đ)</label><input type="number" id="amount" min="0" placeholder="VD: 35000" inputmode="numeric"></div>
+          <div class="field"><label>Nhóm</label><select id="cat"><option>Ăn uống</option><option>Đi lại</option><option>Mua sắm</option><option>Hóa đơn</option><option>Học tập</option><option>Lương / thu nhập</option><option>Khác</option></select></div>
+          <div class="field"><label>Ghi chú</label><input id="note" placeholder="VD: Cơm trưa"></div>
+          <div class="field"><label>Ngày</label><input type="date" id="date"></div>
+        </div>
+        <button class="btn primary" id="btn-add">➕ Thêm giao dịch</button>
+      </section>
+      <section class="card">
+        <div class="spread" style="flex-wrap:wrap">
+          <h2 style="margin:0">Sổ thu chi</h2>
+          <input type="month" id="month" style="max-width:180px">
+        </div>
+        <div class="grid grid-3" style="margin-top:14px">
+          <div class="result"><div class="muted">Tổng thu</div><div class="result-big" id="s-in" style="color:#15803d">0₫</div></div>
+          <div class="result"><div class="muted">Tổng chi</div><div class="result-big" id="s-out" style="color:#b91c1c">0₫</div></div>
+          <div class="result"><div class="muted">Số dư</div><div class="result-big" id="s-bal">0₫</div></div>
+        </div>
+        <div id="list" style="margin-top:14px"></div>
+      </section>
+      </main>
+      <footer>
+        <p>Làm bằng ❤️ · Riêng tư 100% · Miễn phí mãi mãi</p>
+        <p>☕ Donate: MB Bank <b>0374756847</b></p>
+      </footer>
+    </div>
+    <div id="toast" class="toast" role="status"></div>
+    <script type="module" src="/src/main.js"></script>
+  </body>
+</html>
